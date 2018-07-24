@@ -9,7 +9,7 @@ How to study Reinforcement Learning Wiki입니다
 
 이 Wiki는 아래와 같은 주제를 다룹니다
 
-- [요새 강화학습의 사례]
+- [요새 강화학습의 사례](https://github.com/reinforcement-learning-kr/how_to_study_rl/wiki/%EC%B5%9C%EA%B7%BC-%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5-%EC%82%AC%EB%A1%80)
 - [강화학습 분야의 연구 소개(Overview)]
 	- [게임]
 	- [로봇]
