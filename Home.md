@@ -10,10 +10,10 @@ How to study Reinforcement Learning Wiki입니다
 이 Wiki는 아래와 같은 주제를 다룹니다
 
 - [요새 강화학습의 사례](https://github.com/reinforcement-learning-kr/how_to_study_rl/wiki/%EC%B5%9C%EA%B7%BC-%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5-%EC%82%AC%EB%A1%80)
-- [강화학습 분야의 연구 소개(Overview)]
-	- [게임]
-	- [로봇]
-	- [소리, 비전 등 기존 딥러닝 적용]
+- [강화학습 분야의 연구 소개(Overview)](https://github.com/reinforcement-learning-kr/how_to_study_rl/wiki/%EA%B0%95%ED%99%94%ED%95%99%EC%8A%B5-%EB%B6%84%EC%95%BC%EC%9D%98-%EC%97%B0%EA%B5%AC-%EC%86%8C%EA%B0%9C(Overview))
+	- [게임에서의 강화학습]
+	- [로봇에서의 강화학습]
+	- [기존 딥러닝 분야에 적용]
 	- [그 이외]
 - [공부하면 좋은 List]
     - [강화학습 기초]
