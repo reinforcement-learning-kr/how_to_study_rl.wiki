@@ -31,4 +31,4 @@
 - 2차 수정 : 2019. 07. 29
 
 ## How to study Data Science
-Data Science 관련 내용은 Team Neighborhood 분들이 만든 [I-want-to-study-Data-Science]를 참고하시면 좋을 것 같습니다!
+Data Science 관련 내용은 Team Neighborhood 분들이 만든 [I-want-to-study-Data-Science](https://github.com/Team-Neighborhood/I-want-to-study-Data-Science)를 참고하시면 좋을 것 같습니다!
